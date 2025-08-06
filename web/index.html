@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BOPO Boba | Grow Your Boba Shop</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; color: #333; }
+    header { position: fixed; width: 100%; top: 0; left: 0; z-index: 10; background: rgba(0,0,0,0.5); }
+    .nav-container { max-width: 1200px; margin: auto; display: flex; align-items: center; padding: 1em; }
+    .nav-container img { height: 40px; }
+    .nav-container .cta { margin-left: auto; }
+    .nav-container .cta a { text-decoration: none; color: white; background: #FF4081; padding: 0.5em 1em; border-radius: 4px; }
+
+    .hero { position: relative; height: 100vh; overflow: hidden; }
+    .hero video { position: absolute; top: 50%; left: 50%; width: auto; height: 100%; min-width: 100%; min-height: 100%; transform: translate(-50%, -50%); object-fit: cover; }
+    .hero .overlay { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); color: #fff; text-align: center; padding: 0 1em; }
+    .hero .overlay h1 { font-size: 3em; margin-bottom: 0.5em; text-shadow: 0 2px 4px rgba(0,0,0,0.7); }
+    .hero .overlay p { font-size: 1.2em; margin-bottom: 1em; max-width: 600px; line-height: 1.4em; }
+    .hero .overlay .btn { background: #FF4081; color: white; padding: 0.75em 1.5em; border: none; border-radius: 4px; font-size: 1em; cursor: pointer; text-decoration: none; }
+
+    section { padding: 4em 1em; max-width: 1200px; margin: auto; }
+    .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2em; }
+    .feature { text-align: center; }
+    .feature img { height: 80px; margin-bottom: 1em; }
+    .feature h3 { margin-bottom: 0.5em; }
+    .feature p { line-height: 1.4em; }
+
+    footer { background: #f8f8f8; padding: 2em 1em; text-align: center; font-size: 0.9em; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="nav-container">
+    <!-- Logo: place your capy_boba_square.png in assets/ -->
+    <img src="assets/capy_boba_square.png" alt="BOPO Logo">
+    <div class="cta">
+      <a href="https://apps.apple.com/us/app/bopo-boba/id6748178556" target="_blank">Download on the App Store</a>
+    </div>
+  </div>
+</header>
+
+<div class="hero">
+  <!-- Hero video: place your MP4 in assets/hero.mp4 -->
+  <video src="assets/hero.mp4" autoplay muted loop playsinline></video>
+  <div class="overlay">
+    <h1>Drive Foot Traffic to Your Boba Shop</h1>
+    <p>BOPO rewards customers with mystery boxes and collectible Capybara stickers for each visit, turning new patrons into loyal fans.</p>
+    <a class="btn" href="https://apps.apple.com/us/app/bopo-boba/id6748178556" target="_blank">Get the App</a>
+  </div>
+</div>
+
+<section>
+  <h2>Key Features</h2>
+  <div class="features">
+    <div class="feature">
+      <img src="assets/icon-analytics.png" alt="Analytics Icon">
+      <h3>Real-Time Analytics</h3>
+      <p>Monitor unique visits and customer behavior in your live merchant portal.</p>
+    </div>
+    <div class="feature">
+      <img src="assets/icon-rewards.png" alt="Rewards Icon">
+      <h3>Customer Rewards</h3>
+      <p>Incentivize repeat business with mystery boxes and collectible stickers.</p>
+    </div>
+    <div class="feature">
+      <img src="assets/icon-promos.png" alt="Promos Icon">
+      <h3>Promotional Tools</h3>
+      <p>Create custom offers and track their effectiveness.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>About BOPO</h2>
+  <p>BOPO is a mobile platform that drives new and repeat foot traffic to local boba shops by rewarding customers with mystery boxes and collectible Capybara stickers every time they visit. Customers discover BOPO through in-app referrals, in-store signage, and social media, and enjoy the free consumer app to find nearby shops and earn rewards. Shop owners subscribe for $10/month to our hosted merchant portal, where they access real-time visit tracking, customer insights, and promotional tools to grow their business.</p>
+</section>
+
+<footer>
+  &copy; 2025 BOPO, Inc. &mdash; <a href="https://www.bopoboba.com">www.bopoboba.com</a>
+</footer>
+
+</body>
+</html>
